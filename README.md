@@ -12,6 +12,7 @@ Add a small near-eye display to DIY AR glasses and wearable prototypes. The Many
 | Controller | SSD1306 |
 | Interface | I²C, default 7-bit address `0x3C` |
 | Supply and I²C logic | 3.3 V |
+| Overall dimensions | Approx. 58 × 20 × 30 mm (L × W × H) |
 
 ## Connect the module
 
