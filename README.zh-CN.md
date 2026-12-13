@@ -4,6 +4,8 @@
 
 这款模组可为自制 AR 眼镜和可穿戴原型加入近眼显示。它结合 Birdbath 光学结构与 128 × 32 单色 OLED，可用于显示简短文字、数字和图标，例如计数、时间或设备状态。
 
+<img src="assets/product/01-main.png" alt="ManyKit Birdbath AR 光学模组正面" width="520">
+
 | 规格 | 参数 |
 | --- | --- |
 | 显示屏 | 0.91 英寸蓝色单色 OLED，128 × 32 像素 |
@@ -35,6 +37,14 @@ I²C 上拉应接到 3.3 V。示例使用开发板默认的 `Wire` 总线。请�
 如果屏幕没有点亮，请检查模组是否与开发板共地、3.3 V 供电、SDA 和 SCL 接线，并确认 I²C 总线能找到地址 `0x3C`。如果串口监视器显示 `Sent Hello ManyKit to the OLED.`，可以稍微调整眼睛的位置，从光学件中寻找画面。
 
 示例已在 Arduino Pro Mini（ATmega328P，3.3 V，8 MHz）和 ESP32S3 Dev Module（Arduino ESP32 核心 2.0.12）上通过编译。两次编译均使用 Adafruit SSD1306 2.5.13 和 Adafruit GFX Library 1.12.6。实物模组验证待完成。
+
+## 产品图片
+
+| 模组侧面 | 电路板与连接器 |
+| --- | --- |
+| ![光学模组侧面](assets/product/02-side.png) | ![光学模组的电路板与连接器](assets/product/03-pcb.png) |
+| **配件** | **包装预览** |
+| ![模组、线材和螺丝](assets/product/04-accessories.png) | ![带产品卡片的透明包装盒](assets/product/05-package.png) |
 
 ## 许可证
 
