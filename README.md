@@ -4,7 +4,7 @@
 
 Add a small near-eye display to DIY AR glasses and wearable prototypes. The ManyKit module combines birdbath optics with a 128 × 32 monochrome OLED. Use it to show short text, numbers, or icons such as a counter, a clock, or a device status indicator.
 
-<img src="assets/product/01-main.png" alt="Front view of the ManyKit Birdbath AR optical module" width="520">
+<img src="assets/product/ar-display-demo.png" alt="Simulated blue text display through the ManyKit Birdbath AR optical module" width="440">
 
 | Specification | Value |
 | --- | --- |
@@ -25,8 +25,6 @@ Use an Arduino-compatible board with 3.3 V I²C logic. Turn off power before wir
 | `GND` | Ground |
 
 The I²C pull-ups should go to 3.3 V. The example uses your board's default `Wire` bus. Check the board's pinout for its default `SDA` and `SCL` pins.
-
-![Module top view with SDA, SCL, VCC, and GND marked](assets/pinout.png)
 
 ## Run the Arduino example
 

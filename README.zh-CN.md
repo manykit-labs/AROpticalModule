@@ -4,7 +4,7 @@
 
 这款模组可为自制 AR 眼镜和可穿戴原型加入近眼显示。它结合 Birdbath 光学结构与 128 × 32 单色 OLED，可用于显示简短文字、数字和图标，例如计数、时间或设备状态。
 
-<img src="assets/product/01-main.png" alt="ManyKit Birdbath AR 光学模组正面" width="520">
+<img src="assets/product/ar-display-demo.png" alt="ManyKit Birdbath AR 光学模组的蓝色文字显示模拟" width="440">
 
 | 规格 | 参数 |
 | --- | --- |
@@ -25,8 +25,6 @@
 | `GND` | 地 |
 
 I²C 上拉应接到 3.3 V。示例使用开发板默认的 `Wire` 总线。请查阅开发板引脚图，确认默认的 `SDA` 和 `SCL` 引脚。
-
-![模组顶视图，标有 SDA、SCL、VCC 和 GND](assets/pinout.png)
 
 ## 运行 Arduino 示例
 
