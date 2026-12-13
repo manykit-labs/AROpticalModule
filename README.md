@@ -18,6 +18,8 @@ Add a small near-eye display to DIY AR glasses and wearable prototypes. The Many
 
 Use an Arduino-compatible board with 3.3 V I²C logic. Turn off power before wiring and use the module labels to identify the pins.
 
+<img src="assets/product/pinout.png" alt="Top view of the module showing SDA, SCL, VCC, and GND in order from top to bottom" width="640">
+
 | Module | Microcontroller board |
 | --- | --- |
 | `SDA` | I²C data (`SDA`) |

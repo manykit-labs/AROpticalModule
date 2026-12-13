@@ -18,6 +18,8 @@
 
 使用 I²C 逻辑电平为 3.3 V 的 Arduino 兼容开发板。接线前断电，按模组上的标注识别引脚。
 
+<img src="assets/product/pinout.png" alt="模组俯视引脚图，从上到下依次为 SDA、SCL、VCC、GND" width="640">
+
 | 模组引脚 | 开发板引脚 |
 | --- | --- |
 | `SDA` | I²C 数据（`SDA`） |
